@@ -1,0 +1,12 @@
+{
+  "name": "accessatlas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Explainable, disruption-aware campus route planning prototype",
+  "scripts": {
+    "start": "node scripts/serve.cjs",
+    "build": "node scripts/build.cjs",
+    "test": "node --test tests"
+  },
+  "engines": { "node": ">=18" }
+}
